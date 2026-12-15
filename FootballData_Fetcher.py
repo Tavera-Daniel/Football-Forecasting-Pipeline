@@ -5,6 +5,8 @@
 import requests
 import config
 import json
+import os
+import time
 
 
 class FootballData_Fetcher:
@@ -13,12 +15,18 @@ class FootballData_Fetcher:
         self.api_key = config.FOOTBALL_DATA_KEY
         self.base_url = "https://api.football-data.org/v4"
 
-    def FetchLeagueData(self, competition="PL", cache_file=None, season=None):
+    def FetchLeagueData(self, competition="PL", cache_file=None, season=None,max_age_hours=12):
         # season=None means "the current season"
         if cache_file is None:
             label = season if season else "current"
             cache_file = f"fd_standings_{competition}_{label}.json"
-
+        
+        # Delete the cache if it's too old, so the code below fetches fresh data
+        if os.path.exists(cache_file) and max_age_hours is not None:
+            age_hours = (time.time() - os.path.getmtime(cache_file)) / 3600
+            if age_hours > max_age_hours:
+                print(f"Cache is {age_hours:.1f} hours old, refreshing...")
+                os.remove(cache_file)
         try:
             with open(cache_file, "r") as f:
                 print(f"Using cached data from {cache_file}...")
@@ -71,3 +79,21 @@ class FootballData_Fetcher:
             }
             cleaned_data.append(team_info)
         return cleaned_data
+
+    def FetchTeamGoals(self, competition="PL"):
+        # Overall goals scored/conceded for every team, from the SAME cached standings (no extra request)
+        self.FetchLeagueData(competition)   # makes sure the cache file exists (fetches it if missing)
+        cache_file = f"fd_standings_{competition}_current.json"
+        with open(cache_file, "r") as f:
+            data = json.load(f)
+
+        teams = {}
+        for standing in data["standings"]:
+            if standing["type"] == "TOTAL":
+                for row in standing["table"]:
+                    teams[row["team"]["shortName"]] = {
+                        "played": row["playedGames"],
+                        "goals_for": row["goalsFor"],
+                        "goals_against": row["goalsAgainst"],
+                    }
+        return teams

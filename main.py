@@ -5,6 +5,7 @@
 from Data_Fetcher import Data_Fetcher
 from FootballData_Fetcher import FootballData_Fetcher
 from logicCal import logicCal
+from Predictor import Forecaster
 import config
 
 USE_TEST_DATA = False
@@ -16,10 +17,10 @@ def ordinal(n):  # 1 -> 1st, 2 -> 2nd, 11 -> 11th
         return f"{n}th"
     return f"{n}" + {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
 
-def pick_team(calculator):
+def pick_team(calculator, prompt = "Enter the name of your team: "):
     TTeam_stats = None
     while TTeam_stats is None:
-        targetTeam = input("Enter the name of your team: ") # Get user input for their team
+        targetTeam = input(prompt) # Get user input for their team
         TTeam_stats = calculator.get_team_stats(targetTeam) # Get the stats for the target team
     return TTeam_stats
 
@@ -29,6 +30,24 @@ def show_summary(calculator, TTeam_stats):
     print(f"\nFound {TTeam_stats['team_name']} with {TTeam_stats['points']} points. It currently sits at {ordinal(TTeam_stats['rank'])} place.")
     print(f"The highest amount of points {TTeam_stats['team_name']} can get are {maxPointsTeam} points")
     print(f"They currently have {gamesLeft} games left to play.\n")
+
+def show_prediction(calculator, forecaster):
+    home = pick_team(calculator, "Home team: ")
+    away = pick_team(calculator, "Away team: ")
+    
+    while away['team_name'] == home['team_name']:
+        print("A team can't play itself. Pick a different away team.")
+        away = pick_team(calculator, "Away team: ")    
+    
+    r = forecaster.predict_match(home['team_name'], away['team_name'])
+
+    print(f"\n{r['home']} vs {r['away']}")
+    print(f"Expected goals: {r['home_xg']:.2f} - {r['away_xg']:.2f}")
+    print(f"{r['home']} win: {r['home_win']:.1%}")
+    print(f"Draw: {r['draw']:.1%}")
+    print(f"{r['away']} win: {r['away_win']:.1%}")
+    hg, ag = r['likely_score']
+    print(f"Most likely score: {hg}-{ag} ({r['likely_score_prob']:.1%})")
 
 def show_zone(calculator, TTeam_stats, zoneName, boundaryRank):
     gatekeeper = calculator.GetRivalCeiling(TTeam_stats, boundaryRank)
@@ -62,6 +81,7 @@ def show_menu():
     print("  4. All of the above")
     print("  5. Show league table")
     print("  6. Pick a different team")
+    print("  7. Predict a match")
     print("  q. Quit")
 
 def main():
@@ -73,6 +93,10 @@ def main():
         league_table = Data_Fetcher().FetchLeagueData(39)                         # API-Football, 2024 cache
     calculator = logicCal(league_table) # Create an instance of the Logic_Calculator with the fetched data
 
+    forecaster = None
+    if not USE_TEST_DATA and config.DATA_SOURCE == "football-data":
+        forecaster = Forecaster(FootballData_Fetcher().FetchTeamGoals("PL"))
+    
     TTeam_stats = pick_team(calculator)
     show_summary(calculator, TTeam_stats)
 
@@ -95,6 +119,11 @@ def main():
         elif choice == "6":
             TTeam_stats = pick_team(calculator)
             show_summary(calculator, TTeam_stats)
+        elif choice == "7":
+            if forecaster is None:
+                print("Match predictions need live data (DATA_SOURCE = 'football-data').")
+            else:
+                show_prediction(calculator, forecaster)        
         elif choice == "q":
             print("Goodbye!")
             break
