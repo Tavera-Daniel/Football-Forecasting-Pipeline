@@ -1,12 +1,10 @@
 #Main Logic Calculator
 #This script is responsible for using the data from Data Fetcher and calculating the logic
 #Use methods like calculate_top_4,identify_direct_rivals(), calculate_Title_hopes etc
-
-from Data_Fetcher import Data_Fetcher
+import json
 from FootballData_Fetcher import FootballData_Fetcher
 from logicCal import logicCal
 from Predictor import Forecaster
-import config
 
 USE_TEST_DATA = False
 totalGames = 38
@@ -16,6 +14,14 @@ def ordinal(n):  # 1 -> 1st, 2 -> 2nd, 11 -> 11th
     if 11 <= n % 100 <= 13:
         return f"{n}th"
     return f"{n}" + {1: "st", 2: "nd", 3: "rd"}.get(n % 10, "th")
+
+def load_test_table(path="tests/test_standings.json"):
+    # Made-up mid-season table, stored in API-Football's layout, so unwrap it here
+    with open(path, "r") as f:
+        data = json.load(f)
+    rows = data['response'][0]['league']['standings'][0]
+    return [{"rank": t['rank'], "team_name": t['team']['name'],
+             "points": t['points'], "played": t['all']['played']} for t in rows]
 
 def pick_team(calculator, prompt = "Enter the name of your team: "):
     TTeam_stats = None
@@ -86,15 +92,13 @@ def show_menu():
 
 def main():
     if USE_TEST_DATA:
-        league_table = Data_Fetcher().FetchLeagueData(39, "test_standings.json")   # made-up mid-season table
-    elif config.DATA_SOURCE == "football-data":
-        league_table = FootballData_Fetcher().FetchLeagueData("PL")               # live current season
+        league_table = load_test_table()                              # made-up mid-season table
     else:
-        league_table = Data_Fetcher().FetchLeagueData(39)                         # API-Football, 2024 cache
+        league_table = FootballData_Fetcher().FetchLeagueData("PL")   # live current season
     calculator = logicCal(league_table) # Create an instance of the Logic_Calculator with the fetched data
 
     forecaster = None
-    if not USE_TEST_DATA and config.DATA_SOURCE == "football-data":
+    if not USE_TEST_DATA:
         forecaster = Forecaster(FootballData_Fetcher().FetchTeamGoals("PL"))
     
     TTeam_stats = pick_team(calculator)
@@ -121,7 +125,7 @@ def main():
             show_summary(calculator, TTeam_stats)
         elif choice == "7":
             if forecaster is None:
-                print("Match predictions need live data (DATA_SOURCE = 'football-data').")
+                print("Match predictions need live data (set USE_TEST_DATA = False).")
             else:
                 show_prediction(calculator, forecaster)        
         elif choice == "q":
