@@ -1,0 +1,2662 @@
+[
+    {
+        "date": "2024-08-16T19:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-08-17T11:30:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-17T14:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-08-17T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-08-17T14:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-08-17T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-17T16:30:00Z",
+        "home": "West Ham United FC",
+        "away": "Aston Villa FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-18T13:00:00Z",
+        "home": "Brentford FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-18T15:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-19T19:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-24T11:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-24T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "West Ham United FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-24T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-24T14:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-24T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-24T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Everton FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-08-24T16:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-25T13:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-25T13:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Chelsea FC",
+        "home_goals": 2,
+        "away_goals": 6
+    },
+    {
+        "date": "2024-08-25T15:30:00Z",
+        "home": "Liverpool FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-08-31T11:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-31T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-31T14:00:00Z",
+        "home": "Everton FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-08-31T14:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-31T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Aston Villa FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-08-31T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-08-31T16:30:00Z",
+        "home": "West Ham United FC",
+        "away": "Manchester City FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-09-01T12:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-01T12:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-01T15:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-09-14T11:30:00Z",
+        "home": "Southampton FC",
+        "away": "Manchester United FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-09-14T14:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-09-14T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-14T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-14T14:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-14T14:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-14T16:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Everton FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-14T19:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Chelsea FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-15T13:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-15T15:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-21T11:30:00Z",
+        "home": "West Ham United FC",
+        "away": "Chelsea FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Newcastle United FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Liverpool FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-21T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Brentford FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-21T16:30:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Manchester United FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-09-22T13:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-22T15:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Arsenal FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-28T11:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Manchester City FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-28T14:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Leicester City FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-28T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-28T14:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-28T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-28T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Fulham FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-09-28T16:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Liverpool FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-29T13:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-09-29T15:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-09-30T19:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-05T11:30:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-05T14:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-05T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 5,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-10-05T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-05T14:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Fulham FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-10-05T14:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-05T16:30:00Z",
+        "home": "Everton FC",
+        "away": "Newcastle United FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-06T13:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Manchester United FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-06T13:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-06T15:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-10-19T11:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "West Ham United FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-19T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Aston Villa FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-10-19T14:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-10-19T14:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-19T14:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-19T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-10-19T16:30:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Arsenal FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-20T13:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Manchester City FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-10-20T15:30:00Z",
+        "home": "Liverpool FC",
+        "away": "Chelsea FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-21T19:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-25T19:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-10-26T14:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-26T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 4,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-10-26T14:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-10-26T14:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-26T16:30:00Z",
+        "home": "Everton FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-27T14:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Newcastle United FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-27T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-10-27T14:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-10-27T16:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Liverpool FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-02T12:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-02T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-02T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Leicester City FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-02T15:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-02T15:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "West Ham United FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-02T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-02T17:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-03T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Aston Villa FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-03T16:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-04T20:00:00Z",
+        "home": "Fulham FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-09T15:00:00Z",
+        "home": "Brentford FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-09T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Fulham FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-09T15:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-09T15:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Southampton FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-09T17:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-09T20:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-10T14:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Leicester City FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-10T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-11-10T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-10T16:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-23T12:30:00Z",
+        "home": "Leicester City FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-23T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-23T15:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-23T15:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-23T15:00:00Z",
+        "home": "Everton FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-23T15:00:00Z",
+        "home": "Fulham FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 1,
+        "away_goals": 4
+    },
+    {
+        "date": "2024-11-23T17:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 0,
+        "away_goals": 4
+    },
+    {
+        "date": "2024-11-24T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Liverpool FC",
+        "home_goals": 2,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-11-24T16:30:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-25T20:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "West Ham United FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-11-29T20:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-30T15:00:00Z",
+        "home": "Brentford FC",
+        "away": "Leicester City FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-30T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-11-30T15:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-11-30T15:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 4
+    },
+    {
+        "date": "2024-11-30T17:30:00Z",
+        "home": "West Ham United FC",
+        "away": "Arsenal FC",
+        "home_goals": 2,
+        "away_goals": 5
+    },
+    {
+        "date": "2024-12-01T13:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Aston Villa FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-01T13:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Everton FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-01T13:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-01T16:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-03T19:30:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-03T20:15:00Z",
+        "home": "Leicester City FC",
+        "away": "West Ham United FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-04T19:30:00Z",
+        "home": "Everton FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-04T19:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-04T19:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Liverpool FC",
+        "home_goals": 3,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-12-04T19:30:00Z",
+        "home": "Southampton FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 5
+    },
+    {
+        "date": "2024-12-04T20:15:00Z",
+        "home": "Arsenal FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-04T20:15:00Z",
+        "home": "Aston Villa FC",
+        "away": "Brentford FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-05T19:30:00Z",
+        "home": "Fulham FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-05T20:15:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-07T15:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-07T15:00:00Z",
+        "home": "Brentford FC",
+        "away": "Newcastle United FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-07T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-07T17:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 2,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-12-08T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-08T14:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-08T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-08T16:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Chelsea FC",
+        "home_goals": 3,
+        "away_goals": 4
+    },
+    {
+        "date": "2024-12-09T20:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-14T15:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-14T15:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Fulham FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-14T15:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Leicester City FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-14T15:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-14T17:30:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-15T14:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-12-15T16:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-15T19:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-15T19:00:00Z",
+        "home": "Southampton FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 0,
+        "away_goals": 5
+    },
+    {
+        "date": "2024-12-16T20:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-21T12:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-21T15:00:00Z",
+        "home": "Brentford FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-21T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Newcastle United FC",
+        "home_goals": 0,
+        "away_goals": 4
+    },
+    {
+        "date": "2024-12-21T15:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-21T17:30:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 5
+    },
+    {
+        "date": "2024-12-22T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Chelsea FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-22T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Southampton FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-22T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-12-22T14:00:00Z",
+        "home": "Manchester United FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2024-12-22T16:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Liverpool FC",
+        "home_goals": 3,
+        "away_goals": 6
+    },
+    {
+        "date": "2024-12-26T12:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-26T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-26T15:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-26T15:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Aston Villa FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-26T15:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-26T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "West Ham United FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-26T17:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-26T20:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Leicester City FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-27T19:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-27T20:15:00Z",
+        "home": "Arsenal FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-29T14:30:00Z",
+        "home": "Leicester City FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-29T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Southampton FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2024-12-29T15:00:00Z",
+        "home": "Everton FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-29T15:00:00Z",
+        "home": "Fulham FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-29T15:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-29T17:15:00Z",
+        "home": "West Ham United FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 5
+    },
+    {
+        "date": "2024-12-30T19:45:00Z",
+        "home": "Aston Villa FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2024-12-30T19:45:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Chelsea FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2024-12-30T20:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Newcastle United FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-01T17:30:00Z",
+        "home": "Brentford FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-01-04T12:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-04T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 5
+    },
+    {
+        "date": "2025-01-04T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-04T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-01-04T15:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-04T15:00:00Z",
+        "home": "Manchester City FC",
+        "away": "West Ham United FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-04T17:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-05T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-05T16:30:00Z",
+        "home": "Liverpool FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-06T20:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-01-14T19:30:00Z",
+        "home": "West Ham United FC",
+        "away": "Fulham FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-14T19:30:00Z",
+        "home": "Brentford FC",
+        "away": "Manchester City FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-14T19:30:00Z",
+        "home": "Chelsea FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-14T20:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Liverpool FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-15T19:30:00Z",
+        "home": "Everton FC",
+        "away": "Aston Villa FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-15T19:30:00Z",
+        "home": "Leicester City FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-15T19:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-01-15T20:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-16T19:30:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-16T20:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-18T12:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-01-18T15:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-18T15:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Fulham FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-18T15:00:00Z",
+        "home": "Brentford FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-18T17:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-19T14:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-01-19T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-19T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-19T16:30:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 6
+    },
+    {
+        "date": "2025-01-20T20:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-25T15:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-25T15:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-25T15:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-25T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-01-25T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Nottingham Forest FC",
+        "home_goals": 5,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-01-25T17:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Chelsea FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-26T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Brentford FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-26T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Leicester City FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-01-26T16:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-01-26T19:00:00Z",
+        "home": "Fulham FC",
+        "away": "Manchester United FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-01T12:30:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 7,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-01T15:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-01T15:00:00Z",
+        "home": "Everton FC",
+        "away": "Leicester City FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-01T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-01T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-01T17:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-02T14:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-02T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-02T16:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Manchester City FC",
+        "home_goals": 5,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-03T20:00:00Z",
+        "home": "Chelsea FC",
+        "away": "West Ham United FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-12T19:30:00Z",
+        "home": "Everton FC",
+        "away": "Liverpool FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-14T20:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Chelsea FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-15T12:30:00Z",
+        "home": "Leicester City FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-15T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-02-15T15:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-15T15:00:00Z",
+        "home": "Aston Villa FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-15T15:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Newcastle United FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-15T15:00:00Z",
+        "home": "Fulham FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-15T17:30:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-16T14:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-16T16:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-19T19:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Liverpool FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-21T20:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-02-22T12:30:00Z",
+        "home": "Everton FC",
+        "away": "Manchester United FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-22T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-02-22T15:00:00Z",
+        "home": "Fulham FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-22T15:00:00Z",
+        "home": "Arsenal FC",
+        "away": "West Ham United FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-22T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-22T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 0,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-02-22T17:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Chelsea FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-23T14:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 4,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-02-23T16:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-25T19:30:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-25T19:30:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Aston Villa FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-25T19:30:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-25T20:15:00Z",
+        "home": "Chelsea FC",
+        "away": "Southampton FC",
+        "home_goals": 4,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-26T19:30:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-26T19:30:00Z",
+        "home": "Brentford FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-26T19:30:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-02-26T19:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-02-26T20:15:00Z",
+        "home": "Liverpool FC",
+        "away": "Newcastle United FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-02-27T20:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-08T12:30:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Manchester City FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-08T15:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Fulham FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-08T15:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-08T15:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-08T17:30:00Z",
+        "home": "Brentford FC",
+        "away": "Aston Villa FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-08T20:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-09T14:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-03-09T14:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Leicester City FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-09T16:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-10T20:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Newcastle United FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-15T15:00:00Z",
+        "home": "Everton FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-03-15T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 2,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-03-15T15:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-03-15T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-03-15T17:30:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Brentford FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-03-16T13:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-16T13:30:00Z",
+        "home": "Fulham FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-03-16T19:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Manchester United FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-04-01T18:45:00Z",
+        "home": "Arsenal FC",
+        "away": "Fulham FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-01T18:45:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-01T19:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-02T18:45:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Ipswich Town FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-02T18:45:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Aston Villa FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-04-02T18:45:00Z",
+        "home": "Manchester City FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-02T18:45:00Z",
+        "home": "Newcastle United FC",
+        "away": "Brentford FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-02T18:45:00Z",
+        "home": "Southampton FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-02T19:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-03T19:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-05T11:30:00Z",
+        "home": "Everton FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-05T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-05T14:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-05T14:00:00Z",
+        "home": "West Ham United FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-05T16:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-06T13:00:00Z",
+        "home": "Brentford FC",
+        "away": "Chelsea FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-06T13:00:00Z",
+        "home": "Fulham FC",
+        "away": "Liverpool FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-06T13:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Southampton FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-06T15:30:00Z",
+        "home": "Manchester United FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-07T19:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Newcastle United FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-04-12T11:30:00Z",
+        "home": "Manchester City FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 5,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-12T14:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-12T14:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-12T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Aston Villa FC",
+        "home_goals": 0,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-04-12T16:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Brentford FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-13T13:00:00Z",
+        "home": "Chelsea FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-13T13:00:00Z",
+        "home": "Liverpool FC",
+        "away": "West Ham United FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-13T13:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-13T15:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Manchester United FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-14T19:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-16T18:30:00Z",
+        "home": "Newcastle United FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 5,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-19T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-19T14:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-19T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-19T14:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Southampton FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-19T16:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Newcastle United FC",
+        "home_goals": 4,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-20T13:00:00Z",
+        "home": "Fulham FC",
+        "away": "Chelsea FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-20T13:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Arsenal FC",
+        "home_goals": 0,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-04-20T13:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-20T15:30:00Z",
+        "home": "Leicester City FC",
+        "away": "Liverpool FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-21T19:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-22T19:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-23T19:00:00Z",
+        "home": "Arsenal FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-26T11:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-26T14:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "West Ham United FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-26T14:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-26T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-04-26T14:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Leicester City FC",
+        "home_goals": 3,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-04-27T13:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-04-27T15:30:00Z",
+        "home": "Liverpool FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 5,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-01T18:30:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-02T19:00:00Z",
+        "home": "Manchester City FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-03T11:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Fulham FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-03T14:00:00Z",
+        "home": "Everton FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-03T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Southampton FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-03T16:30:00Z",
+        "home": "Arsenal FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-04T13:00:00Z",
+        "home": "Brentford FC",
+        "away": "Manchester United FC",
+        "home_goals": 4,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-05-04T13:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-04T13:00:00Z",
+        "home": "West Ham United FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-04T15:30:00Z",
+        "home": "Chelsea FC",
+        "away": "Liverpool FC",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-05T19:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-10T14:00:00Z",
+        "home": "Fulham FC",
+        "away": "Everton FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-05-10T14:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "Brentford FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-10T14:00:00Z",
+        "home": "Southampton FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-10T14:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-10T16:30:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Aston Villa FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-11T11:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Chelsea FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-11T13:15:00Z",
+        "home": "Manchester United FC",
+        "away": "West Ham United FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-11T13:15:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-11T13:15:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-11T15:30:00Z",
+        "home": "Liverpool FC",
+        "away": "Arsenal FC",
+        "home_goals": 2,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-16T18:30:00Z",
+        "home": "Aston Villa FC",
+        "away": "Tottenham Hotspur FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-16T19:15:00Z",
+        "home": "Chelsea FC",
+        "away": "Manchester United FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-18T11:00:00Z",
+        "home": "Everton FC",
+        "away": "Southampton FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-18T13:15:00Z",
+        "home": "West Ham United FC",
+        "away": "Nottingham Forest FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-18T14:00:00Z",
+        "home": "Brentford FC",
+        "away": "Fulham FC",
+        "home_goals": 2,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-05-18T14:00:00Z",
+        "home": "Leicester City FC",
+        "away": "Ipswich Town FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-18T15:30:00Z",
+        "home": "Arsenal FC",
+        "away": "Newcastle United FC",
+        "home_goals": 1,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-19T19:00:00Z",
+        "home": "Brighton & Hove Albion FC",
+        "away": "Liverpool FC",
+        "home_goals": 3,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-20T19:00:00Z",
+        "home": "Crystal Palace FC",
+        "away": "Wolverhampton Wanderers FC",
+        "home_goals": 4,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-20T19:00:00Z",
+        "home": "Manchester City FC",
+        "away": "AFC Bournemouth",
+        "home_goals": 3,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "AFC Bournemouth",
+        "away": "Leicester City FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Fulham FC",
+        "away": "Manchester City FC",
+        "home_goals": 0,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Ipswich Town FC",
+        "away": "West Ham United FC",
+        "home_goals": 1,
+        "away_goals": 3
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Liverpool FC",
+        "away": "Crystal Palace FC",
+        "home_goals": 1,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Manchester United FC",
+        "away": "Aston Villa FC",
+        "home_goals": 2,
+        "away_goals": 0
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Newcastle United FC",
+        "away": "Everton FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Nottingham Forest FC",
+        "away": "Chelsea FC",
+        "home_goals": 0,
+        "away_goals": 1
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Southampton FC",
+        "away": "Arsenal FC",
+        "home_goals": 1,
+        "away_goals": 2
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Tottenham Hotspur FC",
+        "away": "Brighton & Hove Albion FC",
+        "home_goals": 1,
+        "away_goals": 4
+    },
+    {
+        "date": "2025-05-25T15:00:00Z",
+        "home": "Wolverhampton Wanderers FC",
+        "away": "Brentford FC",
+        "home_goals": 1,
+        "away_goals": 1
+    }
+]
