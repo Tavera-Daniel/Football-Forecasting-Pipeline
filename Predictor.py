@@ -53,7 +53,7 @@ class Forecaster:
         h = self.ratings[home]
         a = self.ratings[away]
 
-        # Expected goals: attack x opponent's defence x league average (with home advantage)
+        # Expected goals: attack x opponent's defence x league average (with home advantage) Added
         home_xg = h["attack"] * a["defence"] * self.avg_home_goals
         away_xg = a["attack"] * h["defence"] * self.avg_away_goals
 
